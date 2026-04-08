@@ -1,0 +1,13 @@
+{
+  "name": "banking-transaction-management-system",
+  "version": "1.0.0",
+  "description": "DBMS Mini Project - Banking Transaction Management System",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && node server.js",
+    "dev:server": "cd server && npm start",
+    "dev:client": "cd client && npm run dev",
+    "render-build": "cd client && npm install && npm run build && cd ../server && npm install"
+  }
+}
